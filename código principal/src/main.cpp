@@ -25,6 +25,15 @@ void loop() {
         digitalWrite(SERVO_CONTROL_OUT, LOW);
         Serial.println("desligou");
         return;
+
+      case 'a':
+      {
+        hip_position.position[2] = atof(&recebido[1]);
+        handle_kinematics();
+        break;
+      }
+      default:
+        break;
     }
   }
   motors_handle();

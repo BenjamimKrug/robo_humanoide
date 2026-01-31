@@ -59,6 +59,8 @@ uint8_t servo_compensated::begin(pwm_val_t *_comp_array,
 
 float servo_compensated::set_target_angle(float new_val)
 {
+  if (isnanf(new_val))
+    return target_angle;
   if (new_val > max_angle)
     target_angle = max_angle;
   else if (new_val < min_angle)

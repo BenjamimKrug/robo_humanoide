@@ -7,7 +7,8 @@
 #include <stdlib.h>
 
 // Includes próprios do projeto
-#include "../include/pinout.h"
+#include "../include/inverted_kinematics.h"
 #include "../include/motor_handler.h"
+#include "../include/pinout.h"
 
 #endif
